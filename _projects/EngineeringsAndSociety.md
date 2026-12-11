@@ -2,7 +2,7 @@
 layout: project
 title: Ethics in Real World Engineering
 description: A detailed look into the Boeing 737 MAX failure
-technologies:
+technologies: n/a
 image: /assets/images/Boeing_max_8_md.jpg
 --- 
 
