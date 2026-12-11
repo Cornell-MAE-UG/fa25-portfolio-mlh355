@@ -16,11 +16,7 @@ However, MCAS relied on a single Angle of Attack (AoA) sensor, creating a critic
 
 The primary ethical concerns in this case involve Boeing's decision to rely on a single sensor and the limited disclosure of MCAS information to pilots and airlines.
 
-This analysis assumes that Boeing personnel understood the potential for sensor failure and that business pressures influenced development decisions. Key ethical concepts include:
-
-- **Safety**: minimizing foreseeable risks to human life.
-- **Transparency**: providing stakeholders with sufficient information to make informed decisions.
-- **Professional Responsibility**: prioritizing public welfare over organizational or financial interests.
+This analysis assumes that Boeing personnel understood the potential for sensor failure and that business pressures influenced development decisions. Key ethical concepts include: safety, transparency, and professional responsibility. These concepts manifest in ways such as: minimizing foreseeable risks to human life, providing stakeholders with sufficient information to make informed decisions, and prioritizing public welfare over organizational or financial interests.
 
 ## Analysis Using the ASME Code of Ethics
 
