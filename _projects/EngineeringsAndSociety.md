@@ -4,7 +4,7 @@ title: Ethics in Real World Engineering
 description: A detailed look into the Boeing 737 MAX failure
 technologies:
 image: /assets/images/Boeing_max_8_md.jpg
----
+--- 
 
 ## Overview
 
@@ -32,39 +32,11 @@ While these decisions may have supported business objectives, they conflicted wi
 
 ## Analysis Using the Luegenbiehl Framework
 
-The Luegenbiehl Framework helps explain both the ethical failures that occurred and the practical challenges faced by individuals within Boeing.
-
-Several constraints likely influenced decision-making, including:
-
-- Organizational pressure
-- Concerns about job security
-- Regulatory ambiguity
-- Limited access to complete information
-
-These factors may help explain why individuals did not pursue the ideal ethical response, even when safety concerns existed. Luegenbiehl Framework Steps 9 and 10 identify these real-world constraints as important considerations when evaluating ethical decision-making.
+The Luegenbiehl Framework helps explain both the ethical failures that occurred and the practical challenges faced by individuals within Boeing. Several constraints likely influenced decision-making, including organizational pressure, concerns about job security, regulatory ambiguity, and limited access to complete information. These factors may help explain why individuals did not pursue the ideal ethical response, even when safety concerns existed. Luegenbiehl Framework Steps 9 and 10 identify these real-world constraints as important considerations when evaluating ethical decision-making.
 
 ## Prevention and Future Recommendations
 
-The framework also emphasizes preventing future ethical failures through solutions at multiple levels.
-
-### Individual Level
-
-- Stronger ethics education and training
-- Greater awareness of professional responsibilities
-- Access to professional support networks
-
-### Organizational Level
-
-- Independent safety review processes
-- Improved internal communication
-- Stronger whistleblower protections
-
-### Systemic Level
-
-- Increased regulatory independence
-- Stronger industry standards
-- More rigorous oversight of safety-critical systems
-
+The framework also emphasizes preventing future ethical failures through solutions at multiple levels. On the individual level this would include stronger ethics education and training, greater awareness of professional responsibilities, and access to professional support networks. On the organizational level this would look like: independent safety review processes, improved internal communication, and stronger whistleblower protections. Finally, on the systemic level we would see: increased regulatory independence, stronger industry standards, and more rigorous oversight of safety-critical systems.
 Luegenbiehl Framework Steps 9 and 10 specifically recommend considering preventative strategies at the individual, organizational, and systemic levels.
 
 ## Conclusion
