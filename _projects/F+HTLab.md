@@ -1,5 +1,5 @@
 ---
-layout: Project
+layout: project
 title: Airfoil Design
 description: Designing and Testing a Wind Turbine Blade
 technologies: Fusion 360, ANSYS
